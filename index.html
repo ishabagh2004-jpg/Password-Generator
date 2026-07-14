@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="pass.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Password Generator</h1>
+
+      <!--Display area for the generated password-->
+      <div class="display-container">
+        <input
+          type="text"
+          placeholder="PASSWORD"
+          id="display"
+          readonly
+          class="display"
+        />
+        <button class="cpybtn">
+          <img src="copy.svg" alt="copy" height="20px" width="20px" />
+        </button>
+      </div>
+    <!--input section--->
+    <div class="input-container">
+      <!--slider-->
+      <div class="Length-container">
+        <p>Password Length</p>
+        <span id="Length">10</span>
+      </div>
+      <input type="range" min="1" max="20" value="10" class="slider" />
+      <!--checkboxes-->
+      <div class="checkbox-container">
+        <div>
+          <input type="checkbox" id="uppercase" checked />
+          <label for="uppercase">Include Uppercase Letters</label>
+        </div>
+        <div>
+          <input type="checkbox" id="lowercase" checked />
+          <label for="lowercase">Include Lowercase Letters</label>
+        </div>
+        <div>
+          <input type="checkbox" id="numbers" checked />
+          <label for="numbers">Include Numbers</label>
+        </div>
+        <div>
+          <input type="checkbox" id="symbols" />
+          <label for="symbols">Include Symbols</label>
+        </div>
+      </div>
+      <!--strength indicator-->
+      <div class="strength-container">
+        <p>Password Strength</p>
+          <div class="indicator" id="indicator"></div>
+        </div>
+      </div>
+      <!--generate button-->
+      <button class="generate-btn">Generate Password</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
